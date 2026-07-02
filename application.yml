@@ -1,0 +1,29 @@
+server:
+  port: 80
+  address: 0.0.0.0
+
+lavalink:
+  plugins:
+    youtube:
+      enabled: true
+      allowSearch: true
+      allowDirectVideoIds: true
+      allowDirectPlaylistIds: true
+      clients:
+        - TVHTML5EMBEDDED
+        - WEBEMBEDDED
+        - WEB
+        - ANDROID_VR
+  server:
+    password: "youshallnotpass"
+    sources:
+      youtube: false
+      soundcloud: true
+      http: true
+    bufferDurationMs: 400
+    frameBufferDurationMs: 5000
+
+logging:
+  level:
+    root: INFO
+    lavalink: INFO
